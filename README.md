@@ -10,17 +10,33 @@
 - 🔨 Building data pipelines and cloud-based projects to strengthen my practical skills.
 - 📚 Always learning and exploring new technologies.
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hemang648"><img src="https://www.gitskins.com/api/section/stats?username=hemang648&theme=github-dark&mode=dark" alt="hemang648's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=hemang648&theme=nightowl&hide_border=true&cache_seconds=86400" alt="hemang648's GitHub Streak" width="49%" />
-</p>
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=hemang648&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=hemang648&theme=tokyonight&hide_border=true&border_radius=12&card_width=700" alt="GitHub Streak" />
 </p>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hemang648&theme=tokyonight" alt="Stats" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hemang648&theme=tokyonight" alt="Top Languages by Repo" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hemang648&theme=tokyonight" alt="Top Languages by Commit" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hemang648&theme=tokyonight&utcOffset=5.5" alt="Productive Time" width="100%" />
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=hemang648&theme=github-dark&mode=dark" alt="HemangJoshi's GitHub Trophies" />
+  <img src="https://komarev.com/ghpvc/?username=hemang648&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ## 🛠️ Languages & Tools
@@ -81,5 +97,8 @@
 <p align="center"><a href="https://www.linkedin.com/in/hemangjoshi12" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:hemangjoshi2020@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=hemang648&theme=github-dark&mode=dark" alt="hemang648's Activity Graph" />
-</p> 
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hemang648/hemang648/output/snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/hemang648/hemang648/output/snake.svg" />
+  </picture>
+</p>

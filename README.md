@@ -36,8 +36,8 @@
 
 > ## Data Engineering & Processing
 <p align="center">
-  <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" alt="Apache Airflow" width="48" height="48" style="margin: 4px;" />
-  <img src="https://cdn.simpleicons.org/dbt/FCA121" alt="dbt" width="48" height="48" style="margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/apache-airflow/default.svg" alt="Apache Airflow" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/dbt/default.svg" alt="dbt" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" alt="Apache Spark" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" />

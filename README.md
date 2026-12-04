@@ -22,9 +22,6 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=hemang648&theme=github-dark&mode=dark" alt="HemangJoshi's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=hemang648&theme=github-dark&mode=dark" alt="hemang648's Activity Graph" />
-</p>
 
 ## 🛠️ Languages & Tools
 
@@ -83,4 +80,6 @@
 ## 🔗 Connect with Me
 <p align="center"><a href="https://www.linkedin.com/in/hemangjoshi12" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:hemangjoshi2020@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-![snake gif](https://github.com/Hemang648/Hemang648/blob/output/github-snake-dark.svg) 
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=hemang648&theme=github-dark&mode=dark" alt="hemang648's Activity Graph" />
+</p> 

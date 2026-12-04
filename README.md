@@ -1,6 +1,6 @@
 <h1><p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=60&lines=Hey+%F0%9F%91%8B+I'm+Hemang+Joshi" alt="Typing SVG" />
-</p> </h1>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=7AA2F7&center=true&vCenter=true&width=800&height=60&lines=Hey+%F0%9F%91%8B+I'm+Hemang+Joshi;Data+%7C+Analytics+%7C+AI%2FML;SQL%2C+Python%2C+Pipelines%2C+Machine+Learning;Open+to+Data+%26+AI+roles" alt="Typing SVG" />
+</p></h1>
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
@@ -98,8 +98,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hemang648/Hemang648/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hemang648/Hemang648/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Hemang648/Hemang648/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hemang648/hemang648/output/snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/hemang648/hemang648/output/snake.svg" />
   </picture>
 </p>
